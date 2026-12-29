@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>荒漠前線 23 - Tactical Arena 23</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <!-- HUD -->
+  <div id="hud">
+    <div id="top-left" class="panel">
+      <div>存活：<strong id="alive-count">23</strong> / 23</div>
+      <div>擊敗：<strong id="kill-count">0</strong></div>
+      <div>排名：<strong id="rank-text">#-</strong></div>
+    </div>
+
+    <div id="top-right">
+      <button id="mute-btn" type="button">音效：開</button>
+      <canvas id="minimap" width="140" height="140"></canvas>
+    </div>
+
+    <div id="bottom-left" class="panel">
+      <div class="hp-header">
+        <span>防彈護甲 / 生命</span>
+        <span id="hp-text">100</span>
+      </div>
+      <div class="bar-bg"><div id="hp-bar"></div></div>
+    </div>
+
+    <div id="bottom-right" class="panel">
+      <div id="weapon-name">[1] 突擊步槍</div>
+      <div id="ammo-text">30 / 30</div>
+      <div id="reload-hint"></div>
+    </div>
+  </div>
+
+  <!-- Start / End Overlay -->
+  <div id="overlay">
+    <h1 id="overlay-title">荒漠前線 23</h1>
+    <p id="overlay-desc">
+      23 人荒漠基地戰術對戰。善用混凝土掩體、貨櫃與沙袋，切換突擊步槍、霰彈槍與狙擊步槍，成為最後存活的戰士！
+    </p>
+    <button class="btn" id="start-btn" type="button">立即開戰</button>
+    <div class="controls">
+      移動：<strong>WASD / 方向鍵</strong> ｜ 瞄準射擊：<strong>滑鼠左鍵</strong> ｜ 換彈：<strong>R</strong> ｜ 切換武器：<strong>1 / 2 / 3 或滾輪</strong>
+    </div>
+  </div>
+
+  <script src="js/game.js"></script>
+</body>
+</html>
